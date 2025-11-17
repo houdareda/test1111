@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Responsive design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Page title -->
+  <title>Egyptra.pro - Best Egypt Tours & Activities | Book Now</title>
+
+  <!-- SEO description -->
+  <meta name="description"
+    content="Discover Egypt tours with Egyptra.pro. Visit pyramids, diving & snorkeling in Hurghada & Sharm El Sheikh. Expert guides, best prices & 24/7 support.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="img/logo.png" sizes="any">
+
+  <!-- Open Graph for social media -->
+  <meta property="og:title" content="Egyptra.pro - Best Egypt Tours & Activities | Book Now">
+  <meta property="og:description"
+    content="Discover Egypt tours with Egyptra.pro. Visit pyramids, diving & snorkeling in Hurghada & Sharm El Sheikh. Expert guides, best prices & 24/7 support.">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter card for Twitter sharing -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Egyptra.pro - Best Egypt Tours & Activities | Book Now">
+  <meta name="twitter:description"
+    content="Discover Egypt tours with Egyptra.pro. Visit pyramids, diving & snorkeling in Hurghada & Sharm El Sheikh. Expert guides, best prices & 24/7 support.">
+
+  <!-- Font Awesome CDN -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" onload="this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer">
+  </noscript>
+
+
+  <!-- File CSS -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <noscript>
+    <link rel="stylesheet" href="css/destinations.css">
+  </noscript>
+  <link rel="stylesheet" href="css/destinations.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+</head>
+
+
+<body>
+
+
+  <!-- Start Hero Destinations Page -->
+  <div class="hero_destinations">
+    <div class="bg_img">
+      <img src="img/photo_6813975525858.webp" alt="">
+    </div>
+
+    <div class="container">
+      <h1 class="head_title">Sharm El Sheikh Tours <br> & Things to Do 2025</h1>
+      <p class="head_text">Explore amazing Sharm El Sheikh with 111 verified activities. Best prices guaranteed with
+        instant booking confirmation, We love Egypt!!</p>
+    </div>
+  </div>
+  <!-- End Hero Destinations Page -->
+
+
+  <!-- Start Search Destinations Section -->
+  <div class="search_destinations">
+    <div class="container">
+      <form action="/search" method="GET" class="search-form">
+        <input type="text" name="q" placeholder="Search for destinations, tours..." required />
+        <button type="submit" aria-label="Search">
+          <i class="fas fa-search" aria-hidden="true"></i> <span>Search</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="dest-quick-filters">
+    <div class="container">
+      <div class="chip-scroll" id="destChipScroll" role="listbox" aria-label="Quick filters">
+        <button class="chip chip-icon btn_filter" type="button" aria-label="Filters">
+          <i class="fas fa-sliders"></i>
+        </button>
+        <a href="#" class="chip dest-filter-tag" data-query="Dates"><i
+            class="fas fa-calendar-alt"></i><span>Dates</span></a>
+        <a href="#" class="chip dest-filter-tag">Day trips</a>
+        <a href="#" class="chip dest-filter-tag">Nightlife</a>
+        <a href="#" class="chip dest-filter-tag">Family friendly</a>
+        <a href="#" class="chip dest-filter-tag">Snorkeling</a>
+        <a href="#" class="chip dest-filter-tag">Desert safari</a>
+        <a href="#" class="chip dest-filter-tag">Historical</a>
+        <a href="#" class="chip dest-filter-tag">Boat trips</a>
+        <a href="#" class="chip dest-filter-tag">Private tours</a>
+        <a href="#" class="chip dest-filter-tag">Budget</a>
+      </div>
+    </div>
+  </div>
+  <!-- End Filter Destinations  -->
+
+
+   
+
+  <div class="dest-results-bar">
+    <div class="container">
+      <div class="dest-results-left">
+        <span class="results-count">500+ results</span>
+        <button class="info-btn" id="rankingInfoBtn" aria-haspopup="dialog" aria-controls="rankingInfoModal"
+          aria-label="Activity ranking info">
+          <i class="fas fa-circle-info"></i>
+        </button>
+      </div>
+      <div class="dest-results-right">
+        <button class="sort-control" id="sortControl" aria-haspopup="true" aria-expanded="false">
+          <span id="sortLabel">Recommended</span>
+          <i class="fas fa-sort"></i>
+        </button>
+        <div class="sort-popover" id="sortPopover" role="menu" aria-hidden="true">
+          <button class="sort-item" data-sort="recommended">Recommended</button>
+          <button class="sort-item" data-sort="top_rated">Top rated</button>
+          <button class="sort-item" data-sort="price_low">Price: Low to High</button>
+          <button class="sort-item" data-sort="price_high">Price: High to Low</button>
+          <button class="sort-item" data-sort="duration_short">Duration: Shortest</button>
+          <button class="sort-item" data-sort="duration_long">Duration: Longest</button>
+        </div>
+      </div>
+     
+    </div>
+  </div>
+
+  
+    <!-- End Search Destinations Section -->
+
+  <div class="resutl_search_dest">
+    <div class="container">
+      <div class="all_tours">
+
+        <div class="tours_item card tours_item_sm">
+          <a href="#" class="tours_link"
+            aria-label="View tour: Cairo: Pyramids, Sphinx & Egyptian Museum Full-Day Tour"></a>
+          <div class="tour_img">
+        
+            <button class="btn_share" onclick="toggleShare(event)" aria-label="Share tour" aria-expanded="false"
+              aria-haspopup="true" type="button">
+              <i class="fas fa-share-alt" aria-hidden="true"></i>
+            </button>
+
+            <div class="share-dropdown" role="menu">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-facebook-f" style="color: #1877f2" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://twitter.com/intent/tweet?url=https://egyptra.com/tours&text=Amazing Egypt Tours"
+                target="_blank" rel="noopener noreferrer" class="share-option" role="menuitem"
+                onclick="event.stopPropagation()">
+                <i class="fab fa-twitter" style="color: #1da1f2" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+              <a href="https://wa.me/?text=Amazing Egypt Tours - https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-whatsapp" style="color: #25d366" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+              <button class="share-option" role="menuitem" onclick="copyLink(event, 'https://egyptra.com/tours')"
+                type="button">
+                <i class="fas fa-link" style="color: #6366f1" aria-hidden="true"></i>
+                <span>Copy Link</span>
+              </button>
+            </div>
+
+            <img src="img/photo_67bc30811b730.jpg" loading="lazy" alt="Cairo Pyramids Tour" />
+          </div>
+
+          <div class="tour_content">
+            <div class="badge_content">
+              <span> <i class="fas fa-fire"></i> Trending</span>
+            </div>
+            <h6><i class="fas fa-map-marker-alt"></i> Cairo</h6>
+            <h2 class="title">
+              Cairo: Pyramids, Sphinx & Egyptian Museum Full-Day Tour
+            </h2>
+            <div class="rate">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="rate_num">4.9</span>
+              <span class="reviews">(2,310 Reviews)</span>
+            </div>
+
+            <div class="icon_box">
+              <div class="days">
+                <i class="fas fa-calendar-day"></i>
+                <span>8 hours</span>
+              </div>
+
+              <div class="person">
+                <i class="fas fa-user-plus"></i>
+                <span>Private option</span>
+              </div>
+            </div>
+
+            <div class="tour_price">
+              <p>From <span class="price">€45</span> <span class="old_Price">€60</span></p>
+              <a href="#" class="btn"> <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tours_item card tours_item_sm">
+          <a href="#" class="tours_link"
+            aria-label="View tour: Luxor: Valley of Kings, Hatshepsut & Karnak Temple Day Trip"></a>
+          <div class="tour_img">
+            
+            <button class="btn_share" onclick="toggleShare(event)" aria-label="Share tour" aria-expanded="false"
+              aria-haspopup="true" type="button">
+              <i class="fas fa-share-alt" aria-hidden="true"></i>
+            </button>
+
+            <div class="share-dropdown" role="menu">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-facebook-f" style="color: #1877f2" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://twitter.com/intent/tweet?url=https://egyptra.com/tours&text=Amazing Egypt Tours"
+                target="_blank" rel="noopener noreferrer" class="share-option" role="menuitem"
+                onclick="event.stopPropagation()">
+                <i class="fab fa-twitter" style="color: #1da1f2" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+              <a href="https://wa.me/?text=Amazing Egypt Tours - https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-whatsapp" style="color: #25d366" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+              <button class="share-option" role="menuitem" onclick="copyLink(event, 'https://egyptra.com/tours')"
+                type="button">
+                <i class="fas fa-link" style="color: #6366f1" aria-hidden="true"></i>
+                <span>Copy Link</span>
+              </button>
+            </div>
+
+            <img src="img/photo_11df39f20c4c2874.webp" loading="lazy" alt="Luxor Temple Tour" />
+          </div>
+
+          <div class="tour_content">
+            <div class="badge_content">
+              <span> <i class="fas fa-gem"></i> Premium</span>
+            </div>
+            <h6><i class="fas fa-map-marker-alt"></i> Luxor</h6>
+            <h2 class="title">
+              Luxor: Valley of Kings, Hatshepsut & Karnak Temple Day Trip
+            </h2>
+            <div class="rate">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <span class="rate_num">4.7</span>
+              <span class="reviews">(892 Reviews)</span>
+            </div>
+
+            <div class="icon_box">
+              <div class="days">
+                <i class="fas fa-calendar-day"></i>
+                <span>10 hours</span>
+              </div>
+
+              <div class="person">
+                <i class="fas fa-user-plus"></i>
+                <span>Max 15 people</span>
+              </div>
+            </div>
+
+            <div class="tour_price">
+              <p>From <span class="price">€65</span></p>
+              <a href="#" class="btn"> <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tours_item card tours_item_sm">
+          <a href="#" class="tours_link"
+            aria-label="View tour: Aswan: Philae Temple, High Dam & Nubian Village Tour"></a>
+          <div class="tour_img">
+            
+            <button class="btn_share" onclick="toggleShare(event)" aria-label="Share tour" aria-expanded="false"
+              aria-haspopup="true" type="button">
+              <i class="fas fa-share-alt" aria-hidden="true"></i>
+            </button>
+
+            <div class="share-dropdown" role="menu">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-facebook-f" style="color: #1877f2" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://twitter.com/intent/tweet?url=https://egyptra.com/tours&text=Amazing Egypt Tours"
+                target="_blank" rel="noopener noreferrer" class="share-option" role="menuitem"
+                onclick="event.stopPropagation()">
+                <i class="fab fa-twitter" style="color: #1da1f2" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+              <a href="https://wa.me/?text=Amazing Egypt Tours - https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-whatsapp" style="color: #25d366" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+              <button class="share-option" role="menuitem" onclick="copyLink(event, 'https://egyptra.com/tours')"
+                type="button">
+                <i class="fas fa-link" style="color: #6366f1" aria-hidden="true"></i>
+                <span>Copy Link</span>
+              </button>
+            </div>
+
+            <img src="img/photo_6813975525858.webp" loading="lazy" alt="Aswan Philae Temple Tour" />
+          </div>
+
+          <div class="tour_content">
+            <div class="badge_content">
+              <span> <i class="fas fa-leaf"></i> Eco</span>
+            </div>
+            <h6><i class="fas fa-map-marker-alt"></i> Aswan</h6>
+            <h2 class="title">
+              Aswan: Philae Temple, High Dam & Nubian Village Tour
+            </h2>
+            <div class="rate">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="rate_num">4.6</span>
+              <span class="reviews">(654 Reviews)</span>
+            </div>
+
+            <div class="icon_box">
+              <div class="days">
+                <i class="fas fa-calendar-day"></i>
+                <span>5 hours</span>
+              </div>
+
+              <div class="person">
+                <i class="fas fa-user-plus"></i>
+                <span>Family friendly</span>
+              </div>
+            </div>
+
+            <div class="tour_price">
+              <p>From <span class="price">€35</span></p>
+              <a href="#" class="btn"> <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="tours_item card tours_item_sm">
+          <a href="#" class="tours_link"
+            aria-label="View tour: Aswan: Philae Temple, High Dam & Nubian Village Tour"></a>
+          <div class="tour_img">
+            
+            <button class="btn_share" onclick="toggleShare(event)" aria-label="Share tour" aria-expanded="false"
+              aria-haspopup="true" type="button">
+              <i class="fas fa-share-alt" aria-hidden="true"></i>
+            </button>
+
+            <div class="share-dropdown" role="menu">
+              <a href="https://www.facebook.com/sharer/sharer.php?u=https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-facebook-f" style="color: #1877f2" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+              <a href="https://twitter.com/intent/tweet?url=https://egyptra.com/tours&text=Amazing Egypt Tours"
+                target="_blank" rel="noopener noreferrer" class="share-option" role="menuitem"
+                onclick="event.stopPropagation()">
+                <i class="fab fa-twitter" style="color: #1da1f2" aria-hidden="true"></i>
+                <span>Twitter</span>
+              </a>
+              <a href="https://wa.me/?text=Amazing Egypt Tours - https://egyptra.com/tours" target="_blank"
+                rel="noopener noreferrer" class="share-option" role="menuitem" onclick="event.stopPropagation()">
+                <i class="fab fa-whatsapp" style="color: #25d366" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+              <button class="share-option" role="menuitem" onclick="copyLink(event, 'https://egyptra.com/tours')"
+                type="button">
+                <i class="fas fa-link" style="color: #6366f1" aria-hidden="true"></i>
+                <span>Copy Link</span>
+              </button>
+            </div>
+
+            <img src="img/photo_6813975525858.webp" loading="lazy" alt="Aswan Philae Temple Tour" />
+          </div>
+
+          <div class="tour_content">
+            <div class="badge_content">
+              <span> <i class="fas fa-leaf"></i> Eco</span>
+            </div>
+            <h6><i class="fas fa-map-marker-alt"></i> Aswan</h6>
+            <h2 class="title">
+              Aswan: Philae Temple, High Dam & Nubian Village Tour
+            </h2>
+            <div class="rate">
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <span class="rate_num">4.6</span>
+              <span class="reviews">(654 Reviews)</span>
+            </div>
+
+            <div class="icon_box">
+              <div class="days">
+                <i class="fas fa-calendar-day"></i>
+                <span>5 hours</span>
+              </div>
+
+              <div class="person">
+                <i class="fas fa-user-plus"></i>
+                <span>Family friendly</span>
+              </div>
+            </div>
+
+            <div class="tour_price">
+              <p>From <span class="price">€35</span></p>
+              <a href="#" class="btn"> <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+       <div class="load-more-wrapper">
+        <button id="loadMoreToursBtn" class="btn btn-load-more" type="button" aria-label="Load more tours">
+          <i class="fas fa-arrow-rotate-right"></i>
+          <span>Load more tours</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- Start Filter Destinations  -->
+
+
+  <footer>
+    <div class="container">
+
+      <div class="big_row">
+        <img class="logo_footer" src="img/logo.png" alt="Egyptra" loading="lazy">
+
+        <p>Discover the magic of Egypt with our expertly crafted tours and unforgettable experiences. Your trusted
+          partner for Egyptian adventures since 2009.</p>
+
+        <div class="icons_footer">
+          <a href="tel:+201011957868" aria-label="Call Egyptra"><i class="fas fa-phone"></i></a>
+          <a href="https://www.facebook.com/egyptra" target="_blank" rel="noopener" aria-label="Facebook"><i
+              class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/egyptra" target="_blank" rel="noopener" aria-label="Instagram"><i
+              class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/201011957868" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+              class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="row">
+        <h4>Popular Destinations</h4>
+
+        <div class="links">
+          <a href="#"><i class="fas fa-caret-right"></i> Hurghada Tours</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Sharm El-Sheikh</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Cairo & Pyramids</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Luxor Tours</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Marsa Alam</a>
+        </div>
+      </div>
+
+
+      <div class="row">
+        <h4>Quick Links</h4>
+
+        <div class="links">
+          <a href="#"><i class="fas fa-caret-right"></i> About Egyptra</a>
+          <a href="#"><i class="fas fa-caret-right"></i> All Tours</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Book Now</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Travel Guide</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Contact Us</a>
+        </div>
+      </div>
+
+
+      <div class="row">
+        <h4>Support</h4>
+
+        <div class="links">
+          <a href="#"><i class="fas fa-caret-right"></i> Customer Support</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Terms & Conditions</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Privacy Policy</a>
+          <a href="#"><i class="fas fa-caret-right"></i> Help Center</a>
+          <a href="#"><i class="fas fa-caret-right"></i> FAQs</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom_footer">
+      <div class="container">
+        <p>&copy; 2024 <span>Egyptra.</span> All Rights Reserved.</p>
+
+        <div class="payment_img">
+          <i class="fas fa-credit-card"></i>
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-paypal"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- End Footer Section -->
+
+  <script defer src="js/swiper-bundle.min.js"></script>
+  <script defer src="js/header.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/home.js"></script>
+  <script defer src="js/contact.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const scroller = document.getElementById('destChipScroll');
+      let isDown = false;
+      let startX = 0;
+      let scrollLeft = 0;
+
+      if (scroller) {
+        scroller.addEventListener('mousedown', function (e) {
+          isDown = true;
+          scroller.classList.add('dragging');
+          startX = e.pageX - scroller.offsetLeft;
+          scrollLeft = scroller.scrollLeft;
+          e.preventDefault();
+        });
+        scroller.addEventListener('mouseleave', function () {
+          isDown = false;
+          scroller.classList.remove('dragging');
+        });
+        scroller.addEventListener('mouseup', function () {
+          isDown = false;
+          scroller.classList.remove('dragging');
+        });
+        scroller.addEventListener('mousemove', function (e) {
+          if (!isDown) return;
+          const x = e.pageX - scroller.offsetLeft;
+          const walk = (x - startX);
+          scroller.scrollLeft = scrollLeft - walk;
+          e.preventDefault();
+        });
+        scroller.addEventListener('touchstart', function (e) {
+          startX = e.touches[0].pageX - scroller.offsetLeft;
+          scrollLeft = scroller.scrollLeft;
+        }, { passive: true });
+        scroller.addEventListener('touchmove', function (e) {
+          const x = e.touches[0].pageX - scroller.offsetLeft;
+          const walk = (x - startX);
+          scroller.scrollLeft = scrollLeft - walk;
+        }, { passive: true });
+      }
+
+      const form = document.querySelector('.search_destinations .search-form');
+      const input = form ? form.querySelector('input[name="q"]') : null;
+      document.querySelectorAll('.dest-filter-tag').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault();
+          if (!form || !input) return;
+          const term = this.getAttribute('data-query') || this.textContent.trim();
+          input.value = term;
+          form.submit();
+        });
+      });
+
+      const infoBtn = document.getElementById('rankingInfoBtn');
+      const infoModal = document.getElementById('rankingInfoModal');
+      const infoClose = document.getElementById('rankingInfoClose');
+      if (infoBtn && infoModal) {
+        infoBtn.addEventListener('click', function () {
+          infoModal.classList.add('show');
+          document.body.style.overflow = 'hidden';
+        });
+      }
+      if (infoClose && infoModal) {
+        infoClose.addEventListener('click', function () {
+          infoModal.classList.remove('show');
+          document.body.style.overflow = '';
+        });
+      }
+      if (infoModal) {
+        infoModal.addEventListener('click', function (e) {
+          if (e.target === infoModal) {
+            infoModal.classList.remove('show');
+            document.body.style.overflow = '';
+          }
+        });
+      }
+
+      const sortControl = document.getElementById('sortControl');
+      const sortPopover = document.getElementById('sortPopover');
+      const sortLabel = document.getElementById('sortLabel');
+      if (sortControl && sortPopover) {
+        sortControl.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isOpen = sortPopover.classList.contains('show');
+          sortPopover.classList.toggle('show');
+          sortControl.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.querySelectorAll('#sortPopover .sort-item').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const label = this.textContent.trim();
+            if (sortLabel) sortLabel.textContent = label;
+            sortPopover.classList.remove('show');
+            sortControl.setAttribute('aria-expanded', 'false');
+          });
+        });
+        document.addEventListener('click', function (e) {
+          if (sortPopover.classList.contains('show') && !sortControl.contains(e.target) && !sortPopover.contains(e.target)) {
+            sortPopover.classList.remove('show');
+            sortControl.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && sortPopover.classList.contains('show')) {
+            sortPopover.classList.remove('show');
+            sortControl.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const loadMoreBtn = document.getElementById('loadMoreToursBtn');
+      if (loadMoreBtn) {
+        loadMoreBtn.addEventListener('click', function () {
+          loadMoreBtn.classList.add('loading');
+          setTimeout(function(){
+            loadMoreBtn.classList.remove('loading');
+          }, 1200);
+        });
+      }
+
+      var taSwiper = new Swiper('.top-attractions-swiper', {
+        slidesPerView: 4,
+        slidesPerGroup: 4,
+        spaceBetween: 18,
+        navigation: {
+          nextEl: '.top_attractions .swiper-button-next',
+          prevEl: '.top_attractions .swiper-button-prev'
+        },
+        pagination: {
+          el: '.top_attractions .swiper-pagination',
+          type: 'fraction'
+        },
+        breakpoints: {
+          0: { slidesPerView: 1, slidesPerGroup: 1 },
+          540: { slidesPerView: 2, slidesPerGroup: 2 },
+          900: { slidesPerView: 3, slidesPerGroup: 3 },
+          1200: { slidesPerView: 4, slidesPerGroup: 4 }
+        },
+        on: {
+          init: function(sw) { updateFraction(sw); },
+          slideChange: function(sw) { updateFraction(sw); }
+        }
+      });
+
+      function updateFraction(sw) {
+        var totalPages = Math.ceil(sw.slides.length / sw.params.slidesPerGroup);
+        var currentPage = Math.floor(sw.activeIndex / sw.params.slidesPerGroup) + 1;
+        var el = sw.pagination && sw.pagination.el;
+        if (el) { el.innerHTML = currentPage + ' / ' + totalPages; }
+      }
+    });
+  </script>
+
+  <div class="modal-overlay" id="rankingInfoModal" role="dialog" aria-modal="true" aria-labelledby="rankingInfoTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="rankingInfoTitle">Activity ranking</h3>
+        <button id="rankingInfoClose" class="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <p>Activities are ranked by popularity, customer ratings, performance, availability, diversity, and revenue
+          (including supplier commissions). Suppliers can increase commissions as part of their marketing investment,
+          but rankings are algorithmic with no guaranteed positions. New activities start with initial assessment
+          rankings. Our algorithm updates regularly.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
